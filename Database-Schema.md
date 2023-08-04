@@ -21,7 +21,7 @@
 <br><br><br>
 ## Events
 <br>
-```javascript
+
 | **field name**    | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | :bigint       | primary key, not null          |
@@ -40,7 +40,7 @@
 | `created_at`      | :datetime     | not null, indexed, unique      |
 | `updated_at`      | :datetime     | not null                       |
 | `organizer_id`    | :bigint       | not null, foreign key          |
-```
+
 <br><br>
 
 ` belongs_to organizer, class_name: User `<br>
@@ -49,7 +49,7 @@
 
 ## Orders
 <br>
-```javascript
+
 | **field name**    | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | :integer      | primary key, not null |
@@ -58,7 +58,6 @@
 | `updated_at`      | :datetime     | not null              |
 | `event_id`        | :bigint       | foreign key           |
 | `ticketholder_id` | :string       | foreign key           |
-```
 <br><br>
 `belongs_to :ticketholder`
 `belongs_to :event`
