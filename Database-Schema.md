@@ -2,16 +2,20 @@
 ## Users
 | **field name**    | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
-| `id`              | integer       | primary key, indexed, not null |
-| `first_name`      | string        | not null                       |
-| `last_name`       | string        | not null                       |
-| `email`           | string        | not null, indexed, unique      |
-| `password_digest` | string        | not null                       |
-| `session_token`   | string        | not null, indexed, unique      |
+| `id`              | :bigint       | primary key, not null          |
+| `first_name`      | :string       | not null                       |
+| `last_name`       | :string       | not null                       |
+| `email`           | :string       | not null, indexed, unique      |
+| `password_digest` | :string       | not null                       |
+| `session_token`   | :string       | not null, indexed, unique      |
+| `created_at`      | :datetime     | not null                       |
+| `updated_at`      | :datetime     | not null                       |
 
-`has_many attending_events (through tickets, source: event)`
+`has_many :organized_events, class_name: :Event, foreign_key: :organizer_id, inverse_of: :organizer, dependent: :destroy`
 <br>
-`has_many organied_events (through tickets, source: event)`
+`has_many :likes, class_name: :Like, foreign_key: :liker_id, dependent: :destroy`
+<br>
+`has_many :liked_events, through: :likes, source: :event`
 <br>
 <br>
 ## Events
