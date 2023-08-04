@@ -56,7 +56,7 @@
             the nocturnal souls of the undead. Join us as the bewitching 
             voice of Florence Welch and the haunting melodies of the 
             Machine weave a tapestry of darkly poetic ballads and
-            powerful anthems. Feel something, while you taste someone. 
+            powerful anthems. Feel something, while you taste someONE. 
             Immerse yourself in the spellbinding atmosphere of the night, 
             where the music ignites the immortal spirit within. 
             Dance with fellow vampires and let the music carry you 
