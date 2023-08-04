@@ -1,6 +1,6 @@
 ## Users
 <br>
-````
+```javascript
 | **field name**    | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | :bigint       | primary key, not null          |
@@ -11,7 +11,7 @@
 | `session_token`   | :string       | not null, indexed, unique      |
 | `created_at`      | :datetime     | not null                       |
 | `updated_at`      | :datetime     | not null                       |
-````
+```
 `has_many :organized_events, class_name: :Event, foreign_key: :organizer_id, inverse_of: :organizer, <br>
       dependent: :destroy`
 <br>
@@ -21,6 +21,7 @@
 <br><br><br>
 ## Events
 <br>
+```javascript
 | **field name**    | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | :bigint       | primary key, not null          |
@@ -39,6 +40,7 @@
 | `created_at`      | :datetime     | not null, indexed, unique      |
 | `updated_at`      | :datetime     | not null                       |
 | `organizer_id`    | :bigint       | not null, foreign key          |
+```
 <br><br>
 
 ` belongs_to organizer, class_name: User `<br>
@@ -47,6 +49,7 @@
 
 ## Orders
 <br>
+```javascript
 | **field name**    | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | :integer      | primary key, not null |
@@ -55,6 +58,7 @@
 | `updated_at`      | :datetime     | not null              |
 | `event_id`        | :bigint       | foreign key           |
 | `ticketholder_id` | :string       | foreign key           |
+```
 <br><br>
 `belongs_to :ticketholder`
 `belongs_to :event`
@@ -62,6 +66,7 @@
 
 ##Likes
 <br>
+```javascript
 | **field name**    | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | :bigint       | primary key, not null |
@@ -69,6 +74,7 @@
 | `updated_at`      | :datetime     | not null              |
 | `liker_id`        | :bigint       | foreign key           |
 | `event_id`        | :bigint       | foreign key           |
+```
 <br><br><br>
 
 **BONUS **
