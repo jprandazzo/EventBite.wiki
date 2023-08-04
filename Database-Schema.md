@@ -49,7 +49,6 @@
 
 ## Orders
 <br>
-
 | **field name**    | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | :integer      | primary key, not null |
@@ -65,7 +64,7 @@
 
 ##Likes
 <br>
-```javascript
+
 | **field name**    | **data type** | **details**           |
 |-------------------|---------------|-----------------------|
 | `id`              | :bigint       | primary key, not null |
@@ -73,7 +72,7 @@
 | `updated_at`      | :datetime     | not null              |
 | `liker_id`        | :bigint       | foreign key           |
 | `event_id`        | :bigint       | foreign key           |
-```
+
 <br><br><br>
 
 **BONUS **
