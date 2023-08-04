@@ -4,7 +4,7 @@
 <br>
 `/signin` - User sign in
 <br>
-`/search' - Search page
+`/search` - Search page
 <br>
 `/organizer/events` - Organizer index page, where user can see all events they've created
 <br>
