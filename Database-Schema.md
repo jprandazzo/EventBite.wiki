@@ -17,9 +17,7 @@
 `has_many :likes, class_name: :Like, foreign_key: :liker_id, dependent: :destroy`
 <br>
 `has_many :liked_events, through: :likes, source: :event`
-<br>
-<br>
-<br>
+<br><br><br>
 ## Events
 <br>
 | **field name**    | **data type** | **details**                    |
@@ -60,15 +58,18 @@
 `belongs_to :ticketholder`
 `belongs_to :event`
 <br><br><br>
-## Tickets (joins users and events)
-* id
-* belongs_to user
-* belongs_to ticket
-* belongs_to organizer
 
+##Likes
+<br>
+| **field name**    | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | :bigint       | primary key, not null |
+| `created_at`      | :datetime     | not null              |
+| `updated_at`      | :datetime     | not null              |
+| `liker_id`        | :bigint       | foreign key           |
+| `event_id`        | :bigint       | foreign key           |
+<br><br><br>
 
 **BONUS **
 ## Follows
-
-## Likes
 
