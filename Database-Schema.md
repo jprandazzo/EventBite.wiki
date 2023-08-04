@@ -58,6 +58,7 @@
 | `updated_at`      | :datetime     | not null              |
 | `event_id`        | :bigint       | foreign key           |
 | `ticketholder_id` | :string       | foreign key           |
+
 <br><br>
 `belongs_to :ticketholder`
 `belongs_to :event`
@@ -73,7 +74,8 @@
 | `updated_at`      | :datetime     | not null              |
 | `liker_id`        | :bigint       | foreign key           |
 | `event_id`        | :bigint       | foreign key           |
-<br><br><br>
+
+<br><br>
 
 **BONUS **
 ## Follows
