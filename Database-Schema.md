@@ -1,6 +1,6 @@
 ## Users
 <br>
-```
+````
 | **field name**    | **data type** | **details**                    |
 |-------------------|---------------|--------------------------------|
 | `id`              | :bigint       | primary key, not null          |
@@ -11,7 +11,7 @@
 | `session_token`   | :string       | not null, indexed, unique      |
 | `created_at`      | :datetime     | not null                       |
 | `updated_at`      | :datetime     | not null                       |
-```
+````
 `has_many :organized_events, class_name: :Event, foreign_key: :organizer_id, inverse_of: :organizer, <br>
       dependent: :destroy`
 <br>
